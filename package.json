@@ -5,11 +5,13 @@
   "productName": "Chore App",
   "author": "MarjenRico <yarcia.marjenrico@gmail.com>",
   "private": true,
-  "scripts": {
-    "lint": "eslint --ext .js,.vue ./",
-    "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
-    "test": "echo \"No test specified\" && exit 0"
-  },
+"scripts": {
+  "dev": "quasar dev",
+  "build": "quasar build",
+  "lint": "eslint --ext .js,.vue ./",
+  "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
+  "test": "echo \"No test specified\" && exit 0"
+},
   "dependencies": {
     "@fawmi/vue-google-maps": "^0.9.72",
     "@quasar/extras": "^1.0.0",
